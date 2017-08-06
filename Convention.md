@@ -1,5 +1,7 @@
 Naming Convention
 
+file
+consts, rectangle_drawer
 
 Class
 Calibration, Line, WindowManager
